@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:56:10Z",
+  "generated_at": "2026-12-24T16:54:40Z",
   "spec_version": "0.5",
   "spec_hash": "e011e3d4b9e94e03",
   "board": {
@@ -61,13 +61,12 @@
       },
       "threshold_text": "Red when inverted (below 0) for 15 straight trading days, or if that happened within the past 24 months",
       "why_text": "The curve is positive at 0.57 today, but was inverted within the past 24 months -- recessions have historically followed within roughly that window of an inversion ending.",
-      "observation_date": "2026-12-22",
-      "days_in_state": 1499,
+      "observation_date": "2026-12-23",
+      "days_in_state": 1500,
       "since": "2022-11-15",
       "source_name": "Federal Reserve (FRED: T10Y3M)",
       "source_url": "https://fred.stlouisfed.org/series/T10Y3M",
       "sparkline": [
-        0.93,
         0.96,
         1.01,
         1.09,
@@ -126,6 +125,7 @@
         0.59,
         0.56,
         0.57,
+        0.57,
         0.57
       ]
     },
@@ -163,7 +163,7 @@
       "threshold_text": "Red when the spread is above 4.75 points, or has widened 1.425 points from its 3-month low, for 10 straight trading days",
       "why_text": "The spread is 3.58 points, below the 4.75-point level and not sharply wider than its recent low.",
       "observation_date": "2026-12-22",
-      "days_in_state": 610,
+      "days_in_state": 611,
       "since": "2025-04-22",
       "source_name": "Federal Reserve (FRED: BAMLH0A0HYM2)",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -236,10 +236,10 @@
       "bucket": "A",
       "role": "leading",
       "state": "green",
-      "value": 1.56,
+      "value": 1.58,
       "unit": "percentage points",
       "threshold": 2.375,
-      "position": -2.3265,
+      "position": -2.2449,
       "legs": [
         {
           "name": "level",
@@ -257,14 +257,13 @@
         "text": "Flat, or not enough history for a trend."
       },
       "threshold_text": "Red when the reading is above 2.375 for 10 straight trading days",
-      "why_text": "The spread is 1.56, below the 2.375 threshold.",
-      "observation_date": "2026-12-21",
-      "days_in_state": 2225,
+      "why_text": "The spread is 1.58, below the 2.375 threshold.",
+      "observation_date": "2026-12-22",
+      "days_in_state": 2226,
       "since": "2020-11-19",
       "source_name": "Federal Reserve (FRED: BAA10Y)",
       "source_url": "https://fred.stlouisfed.org/series/BAA10Y",
       "sparkline": [
-        1.39,
         1.46,
         1.46,
         1.46,
@@ -323,7 +322,8 @@
         1.65,
         1.59,
         1.57,
-        1.56
+        1.56,
+        1.58
       ]
     },
     {
@@ -355,7 +355,7 @@
       "threshold_text": "Red when the reading is above 0.0 for 3 straight weeks",
       "why_text": "The index is -0.44, below the 0.0 threshold.",
       "observation_date": "2026-12-18",
-      "days_in_state": 2420,
+      "days_in_state": 2421,
       "since": "2020-05-08",
       "source_name": "Federal Reserve (FRED: NFCI)",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
@@ -451,7 +451,7 @@
       "threshold_text": "Red when the reading is above 0.95 for 2 straight weeks",
       "why_text": "The index is -0.24, below the 0.95 threshold.",
       "observation_date": "2026-12-18",
-      "days_in_state": 2413,
+      "days_in_state": 2414,
       "since": "2020-05-15",
       "source_name": "Federal Reserve (FRED: STLFSI4)",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
@@ -547,7 +547,7 @@
       "threshold_text": "Red when the reading is above 19.0",
       "why_text": "The net tightening share is 1.70, below the 19.0 threshold.",
       "observation_date": "2026-10-01",
-      "days_in_state": 1087,
+      "days_in_state": 1088,
       "since": "2024-01-01",
       "source_name": "Federal Reserve (FRED: DRTSCILM)",
       "source_url": "https://fred.stlouisfed.org/series/DRTSCILM",
@@ -620,10 +620,10 @@
       "bucket": "A",
       "role": "confirmation",
       "state": "green",
-      "value": -6.4057,
+      "value": -5.6336,
       "unit": "% below 1-year high",
       "threshold": -14.25,
-      "position": 0.3497,
+      "position": 0.2857,
       "legs": [
         {
           "name": "drop",
@@ -637,18 +637,17 @@
         "direction": "flat",
         "steps": 1,
         "unit": "months",
-        "delta_position": 0.358,
+        "delta_position": 0.3549,
         "text": "Flat, or not enough history for a trend."
       },
       "threshold_text": "Red when the index is more than 14.2% below its 1-year high for 10 straight trading days",
-      "why_text": "The index is 6.4% off its 1-year high, inside the 14.2% drawdown threshold.",
-      "observation_date": "2026-12-22",
-      "days_in_state": 1440,
+      "why_text": "The index is 5.6% off its 1-year high, inside the 14.2% drawdown threshold.",
+      "observation_date": "2026-12-23",
+      "days_in_state": 1441,
       "since": "2023-01-13",
       "source_name": "Federal Reserve (FRED: SP500)",
       "source_url": "https://fred.stlouisfed.org/series/SP500",
       "sparkline": [
-        -1.6432,
         -1.8906,
         -1.6995,
         -0.9779,
@@ -707,7 +706,8 @@
         -7.9593,
         -6.6198,
         -6.0081,
-        -6.4057
+        -6.4057,
+        -5.6336
       ]
     },
     {
@@ -739,7 +739,7 @@
       "threshold_text": "Red when the reading is below -0.3325",
       "why_text": "The 3-month average is -0.05, above the -0.3325 threshold.",
       "observation_date": "2026-11-01",
-      "days_in_state": 387,
+      "days_in_state": 388,
       "since": "2025-12-01",
       "source_name": "Federal Reserve (FRED: CFNAIMA3)",
       "source_url": "https://fred.stlouisfed.org/series/CFNAIMA3",
@@ -835,7 +835,7 @@
       "threshold_text": "Red when down 0.95% or more year-over-year for 2 straight months",
       "why_text": "Output is up 1.8% year-over-year, above the -0.95% threshold.",
       "observation_date": "2026-11-01",
-      "days_in_state": 752,
+      "days_in_state": 753,
       "since": "2024-12-01",
       "source_name": "Federal Reserve (FRED: INDPRO)",
       "source_url": "https://fred.stlouisfed.org/series/INDPRO",
@@ -931,7 +931,7 @@
       "threshold_text": "Red when the 4-month average is 19% or more below its 24-month high for 2 straight months",
       "why_text": "Truck sales are 3.3% off their 2-year high, inside the 19% threshold.",
       "observation_date": "2026-11-01",
-      "days_in_state": 205,
+      "days_in_state": 206,
       "since": "2026-06-01",
       "source_name": "Federal Reserve (FRED: HTRUCKSSAAR)",
       "source_url": "https://fred.stlouisfed.org/series/HTRUCKSSAAR",
@@ -1027,7 +1027,7 @@
       "threshold_text": "Red when down 9.5% or more year-over-year for 2 straight months",
       "why_text": "Permits are down 14.1% year-over-year, above the -9.5% threshold.",
       "observation_date": "2026-11-01",
-      "days_in_state": 1240,
+      "days_in_state": 1241,
       "since": "2023-08-01",
       "source_name": "Federal Reserve (FRED: PERMIT)",
       "source_url": "https://fred.stlouisfed.org/series/PERMIT",
@@ -1123,7 +1123,7 @@
       "threshold_text": "Red when down 1.9% or more year-over-year for 2 straight months",
       "why_text": "Orders are up 11.9% year-over-year, above the -1.9% threshold.",
       "observation_date": "2026-11-01",
-      "days_in_state": 1056,
+      "days_in_state": 1057,
       "since": "2024-02-01",
       "source_name": "Federal Reserve (FRED: NEWORDER)",
       "source_url": "https://fred.stlouisfed.org/series/NEWORDER",
@@ -1219,7 +1219,7 @@
       "threshold_text": "Red when down 2.85% or more year-over-year for 2 straight months",
       "why_text": "Temp employment is up 1.8% year-over-year, above the -2.85% threshold.",
       "observation_date": "2026-11-01",
-      "days_in_state": 356,
+      "days_in_state": 357,
       "since": "2026-01-01",
       "source_name": "Federal Reserve (FRED: TEMPHELPS)",
       "source_url": "https://fred.stlouisfed.org/series/TEMPHELPS",
@@ -1320,7 +1320,7 @@
       "threshold_text": "Red when above 1.9, or rising for 3 straight quarters",
       "why_text": "The delinquency rate is 1.27, below 1.9 and not on a sustained rise.",
       "observation_date": "2026-07-01",
-      "days_in_state": 631,
+      "days_in_state": 632,
       "since": "2025-04-01",
       "source_name": "Federal Reserve (FRED: DRBLACBS)",
       "source_url": "https://fred.stlouisfed.org/series/DRBLACBS",
@@ -1393,10 +1393,10 @@
       "bucket": "C",
       "role": "lagging",
       "state": "green",
-      "value": -2.7308,
+      "value": -1.3369,
       "unit": "% above 1-year low",
       "threshold": 19.0,
-      "position": -0.6105,
+      "position": -0.5071,
       "legs": [
         {
           "name": "rise",
@@ -1414,14 +1414,13 @@
         "text": "Flat, or not enough history for a trend."
       },
       "threshold_text": "Red when 19% or more above the 1-year low for 3 straight weeks",
-      "why_text": "Claims are -2.7% above their 1-year low, inside the 19% threshold.",
-      "observation_date": "2026-12-12",
-      "days_in_state": 1201,
+      "why_text": "Claims are -1.3% above their 1-year low, inside the 19% threshold.",
+      "observation_date": "2026-12-19",
+      "days_in_state": 1202,
       "since": "2023-09-09",
       "source_name": "Federal Reserve (FRED: ICSA)",
       "source_url": "https://fred.stlouisfed.org/series/ICSA",
       "sparkline": [
-        5.9579,
         5.3738,
         6.0748,
         5.0234,
@@ -1480,7 +1479,8 @@
         0.6402,
         -0.6402,
         -0.9021,
-        -2.7308
+        -2.7308,
+        -1.3369
       ]
     },
     {
@@ -1489,10 +1489,10 @@
       "bucket": "C",
       "role": "lagging",
       "state": "green",
-      "value": -10.8108,
+      "value": -13.5079,
       "unit": "% year-over-year",
       "threshold": 14.25,
-      "position": -0.3579,
+      "position": -0.5014,
       "legs": [
         {
           "name": "yoy",
@@ -1504,20 +1504,19 @@
       "position_basis": "yoy",
       "trend": {
         "direction": "flat",
-        "steps": 0,
+        "steps": 1,
         "unit": "months",
-        "delta_position": 0.0,
+        "delta_position": -0.031,
         "text": "Flat, or not enough history for a trend."
       },
       "threshold_text": "Red when up 14.25% or more year-over-year for 3 straight weeks",
-      "why_text": "Claims are down 10.8% year-over-year, below the 14.25% threshold.",
-      "observation_date": "2026-12-05",
-      "days_in_state": 1096,
+      "why_text": "Claims are down 13.5% year-over-year, below the 14.25% threshold.",
+      "observation_date": "2026-12-12",
+      "days_in_state": 1097,
       "since": "2023-12-23",
       "source_name": "Federal Reserve (FRED: CCSA)",
       "source_url": "https://fred.stlouisfed.org/series/CCSA",
       "sparkline": [
-        5.3967,
         4.5842,
         4.0642,
         3.2856,
@@ -1576,7 +1575,8 @@
         -13.227,
         -11.3872,
         -12.7244,
-        -10.8108
+        -11.4467,
+        -13.5079
       ]
     },
     {
@@ -1608,7 +1608,7 @@
       "threshold_text": "Red when the reading is above 0.4999",
       "why_text": "The sahm rule reading is -0.03, below the 0.4999 threshold.",
       "observation_date": "2026-11-01",
-      "days_in_state": 813,
+      "days_in_state": 814,
       "since": "2024-10-01",
       "source_name": "Federal Reserve (FRED: SAHMREALTIME)",
       "source_url": "https://fred.stlouisfed.org/series/SAHMREALTIME",
@@ -1709,7 +1709,7 @@
       "threshold_text": "Red when above 2.85 and rising for 1 straight quarter",
       "why_text": "Delinquencies are at 2.83%, below the 2.85% threshold.",
       "observation_date": "2026-07-01",
-      "days_in_state": 905,
+      "days_in_state": 906,
       "since": "2024-07-01",
       "source_name": "Federal Reserve (FRED: DRCCLACBS)",
       "source_url": "https://fred.stlouisfed.org/series/DRCCLACBS",
@@ -1810,7 +1810,7 @@
       "threshold_text": "Red when above 2.375 and rising for 2 straight quarters",
       "why_text": "Delinquencies are at 1.81%, below the 2.375% threshold.",
       "observation_date": "2026-07-01",
-      "days_in_state": 2274,
+      "days_in_state": 2275,
       "since": "2020-10-01",
       "source_name": "Federal Reserve (FRED: DRSFRMACBS)",
       "source_url": "https://fred.stlouisfed.org/series/DRSFRMACBS",
@@ -1906,7 +1906,7 @@
       "threshold_text": "Red when down 0.0% or more year-over-year for 2 straight months",
       "why_text": "Sales are up 2.4% year-over-year, above the 0.0% threshold.",
       "observation_date": "2026-11-01",
-      "days_in_state": 813,
+      "days_in_state": 814,
       "since": "2024-10-01",
       "source_name": "Federal Reserve (FRED: RRSFS)",
       "source_url": "https://fred.stlouisfed.org/series/RRSFS",
@@ -4912,6 +4912,11 @@
     },
     {
       "date": "2026-12-23",
+      "fraction": 0.05,
+      "tier": "QUIET"
+    },
+    {
+      "date": "2026-12-24",
       "fraction": 0.05,
       "tier": "QUIET"
     }
